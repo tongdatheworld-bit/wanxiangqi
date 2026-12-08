@@ -4704,7 +4704,7 @@
         {"name":"鬼谷子","img":"images/heroes/guiguzi.png","isCore":false},
         {"name":"少司缘","img":"images/heroes/shaosiyuan.png","isCore":false},
         {"name":"大司命","img":"images/heroes/dasiming.png","isCore":false},
-        {"name":"瑶","img":"images/heroes/yao.png","isCore":false},
+        {"name":"瑶","img":"images/heroes/yaomei.png","isCore":false},
         {"name":"扁鹊","img":"images/heroes/bianque.png","isCore":false},
         {"name":"太乙真人","img":"images/heroes/taiyizhenren.png","isCore":false}
     ],
@@ -4726,7 +4726,7 @@
         },
         {
             "name": "瑶",
-            "img": "images/heroes/yao.png",
+            "img": "images/heroes/yaomei.png",
             "desc": "开团给全队分装备，附身刘邦保护刘邦，并提供控制效果"
         },
         {
@@ -4787,7 +4787,7 @@
                 {"name":"鬼谷子","img":"images/heroes/guiguzi.png"},
                 {"name":"少司缘","img":"images/heroes/shaosiyuan.png"},
                 {"name":"大司命","img":"images/heroes/dasiming.png"},
-                {"name":"瑶","img":"images/heroes/yao.png"},
+                {"name":"瑶","img":"images/heroes/yaomei.png"},
                 {"name":"扁鹊","img":"images/heroes/bianque.png"},
                 {"name":"太乙真人","img":"images/heroes/taiyizhenren.png"}
             ],
@@ -4800,7 +4800,7 @@
                 {"name":"鬼谷子","img":"images/heroes/guiguzi.png"},
                 {"name":"少司缘","img":"images/heroes/shaosiyuan.png"},
                 {"name":"大司命","img":"images/heroes/dasiming.png"},
-                {"name":"瑶","img":"images/heroes/yao.png"},
+                {"name":"瑶","img":"images/heroes/yaomei.png"},
                 {"name":"扁鹊","img":"images/heroes/bianque.png"},
                 {"name":"太乙真人","img":"images/heroes/taiyizhenren.png"}
             ],
